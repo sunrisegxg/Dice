@@ -44,13 +44,15 @@ class _DicePageState extends State<DicePage> {
       body: Center(
         child: Row(
           children: [
-            GestureDetector(
-              onTap: () => rollDice(),
-              child: Expanded(child: Image.asset('assets/$leftDiceNumber.png')),
+            Expanded(
+              child: GestureDetector(
+                onTap: () => rollDice(),
+                child: Image.asset('assets/$leftDiceNumber.png'),
+              ),
             ),
-            GestureDetector(
-              onTap: () => rollDice(),
-              child: Expanded(
+            Expanded(
+              child: GestureDetector(
+                onTap: () => rollDice(),
                 child: Image.asset('assets/$rightDiceNumber.png'),
               ),
             ),
